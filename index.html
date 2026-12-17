@@ -21,10 +21,11 @@
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.machmila.com/img/logo-machmila.png">
 
-  <!-- Tipografías Profesionales (Inter + Plus Jakarta Sans) -->
+  <!-- Tipografías Profesionales (Inter + Plus Jakarta Sans + Archivo para el logo) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800&display=swap" rel="stylesheet">
 
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -104,13 +105,20 @@
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W8FH7WWJ"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-  <!-- HEADER BLACK & GOLD CON LOGO INTEGRADO -->
+  <!-- HEADER BLACK & GOLD CON LOGO VECTORIAL SVG -->
   <header class="bg-brand-charcoal text-white sticky top-0 z-40 shadow-lg border-b border-brand-gold/25">
     <div class="max-w-7xl mx-auto px-4 py-2.5 flex flex-wrap md:flex-nowrap items-center justify-between gap-4">
 
-      <!-- Logo Machmila -->
-      <a href="#" onclick="volverAlCatalogo(event)" class="flex items-center shrink-0">
-        <img src="img/logo-machmila.png" alt="Machmila Industrial Machinery" class="h-11 md:h-12 w-auto object-contain">
+      <!-- Logo Machmila (SVG Vectorial) -->
+      <a href="#" onclick="volverAlCatalogo(event)" class="flex items-center gap-3 shrink-0" style="font-family: 'Archivo', Arial, sans-serif;">
+        <svg class="w-10 h-10 md:w-11 md:h-11 shrink-0" viewBox="0 0 200 200" role="img" aria-label="Símbolo Machmila">
+          <polygon points="100,6 182,53 182,147 100,194 18,147 18,53" fill="#e6c24a"></polygon>
+          <path d="M52 142V60L100 108L148 60V142" fill="none" stroke="#14151c" stroke-width="22" stroke-linejoin="miter"></path>
+        </svg>
+        <div class="flex flex-col leading-none">
+          <span class="text-xl md:text-2xl font-extrabold tracking-[0.12em] text-white">MACH<span class="text-[#e6c24a]">MILA</span></span>
+          <span class="text-[8px] md:text-[9px] font-medium tracking-[0.28em] text-[#a3a6b8] mt-1 whitespace-nowrap">INDUSTRIAL MACHINERY</span>
+        </div>
       </a>
 
       <!-- Buscador Central estilo Amazon / Marketplace -->
@@ -398,11 +406,17 @@
     </svg>
   </a>
 
-  <!-- Footer -->
+  <!-- Footer con Logo Vectorial SVG -->
   <footer class="bg-brand-obsidian text-slate-400 text-xs py-8 border-t border-slate-800">
     <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
       <div class="flex items-center gap-3">
-        <img src="img/logo-machmila.png" alt="Machmila" class="h-7 w-auto object-contain opacity-90">
+        <div class="flex items-center gap-2 shrink-0" style="font-family: 'Archivo', Arial, sans-serif;">
+          <svg class="w-7 h-7 shrink-0" viewBox="0 0 200 200" role="img" aria-label="Símbolo Machmila">
+            <polygon points="100,6 182,53 182,147 100,194 18,147 18,53" fill="#e6c24a"></polygon>
+            <path d="M52 142V60L100 108L148 60V142" fill="none" stroke="#14151c" stroke-width="22" stroke-linejoin="miter"></path>
+          </svg>
+          <span class="text-sm font-extrabold tracking-[0.12em] text-white">MACH<span class="text-[#e6c24a]">MILA</span></span>
+        </div>
         <p>© 2026 Machmila Industrial Machinery. All rights reserved.</p>
       </div>
       <p>Miami, FL • sales@machmila.com • +1 (305) 409-2128</p>
