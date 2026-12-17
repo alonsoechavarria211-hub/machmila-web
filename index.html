@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+
   <!-- SEO Técnico, Bilingüe & Canonical -->
-  <title id="meta-title">Machmila | Heavy Machinery & Industrial Equipment Marketplace USA</title>
-  <meta id="meta-desc" name="description" content="B2B Marketplace of heavy machinery, industrial electric motors, and construction equipment inspected in the United States. Direct quotes and international export.">
-  <meta name="keywords" content="heavy equipment for sale USA, industrial motors for sale, venta maquinaria pesada USA, excavadoras usadas Caterpillar, maquinaria construccion exportacion, Machmila">
+  <title id="meta-title">Machmila | Industrial Machinery & Heavy Equipment Marketplace USA</title>
+  <meta id="meta-desc" name="description" content="B2B Marketplace for plastic processing, metalworking, packaging, material handling, and industrial machinery in the United States. Direct quotes and international export.">
+  <meta name="keywords" content="plastic processing equipment, auxiliary equipment chillers, metalworking CNC machines, packaging equipment, material handling, industrial machinery USA, maquinaria industrial USA, Machmila">
   <link rel="canonical" href="https://www.machmila.com/" />
   <link rel="alternate" hreflang="es" href="https://www.machmila.com/" />
   <link rel="alternate" hreflang="en" href="https://www.machmila.com/" />
@@ -15,12 +15,13 @@
   <meta name="robots" content="index, follow">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Machmila | Heavy Equipment & Industrial Machinery">
-  <meta property="og:description" content="Verified inventory of heavy machinery and industrial equipment in the US. Direct quotes and global shipping.">
+  <meta property="og:title" content="Machmila | Industrial Machinery Marketplace">
+  <meta property="og:description" content="Verified inventory of plastic processing, metalworking, packaging, and industrial machinery in the US. Direct quotes and global shipping.">
   <meta property="og:url" content="https://www.machmila.com/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://www.machmila.com/img/logo-machmila.png">
 
-  <!-- Tipografías Profesionales estilo Amazon / Marketplace Moderno (Inter + Plus Jakarta Sans) -->
+  <!-- Tipografías Profesionales (Inter + Plus Jakarta Sans) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
@@ -40,10 +41,11 @@
     "@graph": [
       {
         "@type": "Store",
-        "name": "Machmila Heavy Machinery & Industrial Equipment",
+        "name": "Machmila Industrial Machinery",
         "url": "https://www.machmila.com",
+        "logo": "https://www.machmila.com/img/logo-machmila.png",
         "telephone": "+1-305-409-2128",
-        "description": "Industrial machinery, electric motors, and heavy construction equipment marketplace in the United States with international export.",
+        "description": "Industrial machinery marketplace specializing in plastic processing equipment, auxiliary equipment (chillers, granulators, dryers), metalworking CNC machines, packaging lines, and material handling in the USA.",
         "areaServed": ["US", "CO", "MX", "LATAM"],
         "knowsLanguage": ["es", "en"]
       },
@@ -55,15 +57,15 @@
             "name": "¿Cómo solicitar cotización o inspección de una maquinaria en Machmila?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Selecciona el equipo en nuestro catálogo para abrir su ficha técnica (PDP) y haz clic en Cotizar por WhatsApp o envía el formulario directo para recibir reporte técnico y precios FOB/CIF."
+              "text": "Selecciona el equipo en nuestro catálogo para abrir su ficha técnica y haz clic en Cotizar por WhatsApp o envía el formulario directo para recibir precio, disponibilidad y opciones de envío."
             }
           },
           {
             "@type": "Question",
-            "name": "Does Machmila ship heavy equipment internationally?",
+            "name": "Does Machmila source and ship industrial machinery internationally?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, Machmila coordinates inland US trucking to major ports (Miami, Houston, Jacksonville) and export documentation for Latin America and global destinations."
+              "text": "Yes, Machmila coordinates US domestic freight and export logistics to major ports (Miami, Houston, Savannah) for Latin America and global destinations."
             }
           }
         ]
@@ -72,7 +74,7 @@
   }
   </script>
 
-  <!-- Tailwind CSS con Configuración de Fuente Personalizada -->
+  <!-- Tailwind CSS con Paleta Black & Gold -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -84,11 +86,11 @@
           },
           colors: {
             brand: {
-              dark: '#0F1E2E',
-              navy: '#162A3E',
-              orange: '#FF6B00',
-              orangeHover: '#E05E00',
-              surface: '#F4F6F8'
+              obsidian: '#14171F',
+              charcoal: '#1C2029',
+              gold: '#E2B93B',
+              goldHover: '#C9A227',
+              surface: '#F5F6F8'
             }
           }
         }
@@ -102,68 +104,45 @@
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W8FH7WWJ"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-  <!-- HEADER ESTILO AMAZON / ALIBABA (Búsqueda integrada + Selector de Idioma) -->
-  <header class="bg-brand-dark text-white sticky top-0 z-40 shadow-md">
-    <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap md:flex-nowrap items-center justify-between gap-4">
-      
-      <!-- Logo -->
-      <a href="#" onclick="volverAlCatalogo(event)" class="flex items-center gap-2.5 shrink-0">
-        <div class="w-9 h-9 bg-brand-orange text-white font-display font-extrabold text-xl flex items-center justify-center rounded-md shadow-sm">
-          M
-        </div>
-        <div class="leading-none">
-          <span class="font-display text-xl font-extrabold tracking-tight text-white block">MACHMILA</span>
-          <span class="text-[10px] text-slate-400 font-medium tracking-widest uppercase">Heavy & Industrial</span>
-        </div>
+  <!-- HEADER BLACK & GOLD CON LOGO INTEGRADO -->
+  <header class="bg-brand-charcoal text-white sticky top-0 z-40 shadow-lg border-b border-brand-gold/25">
+    <div class="max-w-7xl mx-auto px-4 py-2.5 flex flex-wrap md:flex-nowrap items-center justify-between gap-4">
+
+      <!-- Logo Machmila -->
+      <a href="#" onclick="volverAlCatalogo(event)" class="flex items-center shrink-0">
+        <img src="img/logo-machmila.png" alt="Machmila Industrial Machinery" class="h-11 md:h-12 w-auto object-contain">
       </a>
 
-      <!-- Buscador Central estilo Marketplace -->
+      <!-- Buscador Central estilo Amazon / Marketplace -->
       <div class="order-3 md:order-2 w-full md:flex-1 md:max-w-2xl">
-        <div class="flex rounded-md overflow-hidden bg-white shadow-inner focus-within:ring-2 focus-within:ring-brand-orange">
-          <input type="text" id="filtro-texto" oninput="aplicarFiltros()" 
-                 placeholder="Search machinery, motors, brands (e.g., Reliance, Caterpillar, 45 HP)..."
+        <div class="flex rounded-md overflow-hidden bg-white shadow-inner focus-within:ring-2 focus-within:ring-brand-gold">
+          <input type="text" id="filtro-texto" oninput="aplicarFiltros()"
+                 placeholder="Search machinery, chillers, CNC, motors..."
                  class="w-full px-4 py-2.5 text-sm text-slate-900 placeholder-slate-400 outline-none">
-          <button onclick="aplicarFiltros()" aria-label="Search" class="bg-brand-orange hover:bg-brand-orangeHover text-white px-5 flex items-center justify-center transition">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <button onclick="aplicarFiltros()" aria-label="Search" class="bg-brand-gold hover:bg-brand-goldHover text-brand-obsidian px-5 flex items-center justify-center transition font-bold">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z"/>
             </svg>
           </button>
         </div>
       </div>
 
-      <!-- Acciones Derecha: Idioma + Contacto Directo -->
+      <!-- Acciones Derecha: Selector ES/EN + Cotizar -->
       <div class="order-2 md:order-3 flex items-center gap-3 shrink-0">
-        <div class="flex items-center bg-brand-navy rounded-md p-0.5 border border-slate-700 text-xs">
+        <div class="flex items-center bg-brand-obsidian rounded-md p-0.5 border border-slate-700/80 text-xs">
           <button onclick="cambiarIdioma('es', true)" id="btn-lang-es" class="px-2.5 py-1 rounded font-bold text-slate-300 hover:text-white transition">ES</button>
-          <button onclick="cambiarIdioma('en', true)" id="btn-lang-en" class="px-2.5 py-1 rounded font-bold bg-brand-orange text-white transition">EN</button>
+          <button onclick="cambiarIdioma('en', true)" id="btn-lang-en" class="px-2.5 py-1 rounded font-bold bg-brand-gold text-brand-obsidian transition">EN</button>
         </div>
 
-        <a href="#contacto" class="hidden sm:inline-flex items-center gap-1.5 bg-brand-navy hover:bg-slate-700 border border-slate-600 text-white font-semibold px-3.5 py-2 rounded-md text-xs transition" data-i18n="btn_quote_nav">
+        <a href="#contacto" class="hidden sm:inline-flex items-center gap-1.5 bg-brand-gold hover:bg-brand-goldHover text-brand-obsidian font-bold px-3.5 py-2 rounded-md text-xs transition shadow-sm" data-i18n="btn_quote_nav">
           Request a Quote
         </a>
       </div>
     </div>
 
-    <!-- Sub-barra de confianza y navegación rápida -->
-    <div class="bg-brand-navy border-t border-slate-800/80 text-xs text-slate-300">
-      <div class="max-w-7xl mx-auto px-4 py-2 flex items-center justify-between overflow-x-auto whitespace-nowrap gap-6">
-        <div class="flex items-center gap-6">
-          <a href="#catalogo" onclick="volverAlCatalogo(event)" class="hover:text-white font-medium flex items-center gap-1.5">
-            <svg class="w-4 h-4 text-brand-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
-            <span data-i18n="nav_inventory">All Inventory</span>
-          </a>
-          <span class="text-slate-600">|</span>
-          <span class="flex items-center gap-1.5 text-slate-300">
-            <svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            <span data-i18n="trust_1">US Inspected Equipment</span>
-          </span>
-          <span class="hidden md:flex items-center gap-1.5 text-slate-300">
-            <svg class="w-4 h-4 text-brand-orange" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"/></svg>
-            <span data-i18n="trust_2">Nationwide Freight & Export</span>
-          </span>
-        </div>
-        <a href="#faq" class="hover:text-white text-slate-300 font-medium" data-i18n="nav_faq">FAQ</a>
-      </div>
+    <!-- Barra Rápida de Categorías Principales (UX estilo Amazon / Shein) -->
+    <div class="bg-brand-obsidian border-t border-white/10 text-xs text-slate-300">
+      <div id="barra-categorias" class="max-w-7xl mx-auto px-4 py-2 flex items-center gap-2 overflow-x-auto whitespace-nowrap"></div>
     </div>
   </header>
 
@@ -171,62 +150,90 @@
   <div class="flex-grow">
 
     <!-- ========================================== -->
-    <!-- VISTA 1: PLP ESTILO MARKETPLACE (AMAZON/ML)-->
+    <!-- VISTA 1: PLP ESTILO MARKETPLACE            -->
     <!-- ========================================== -->
     <div id="vista-plp" class="max-w-7xl mx-auto px-4 py-6">
-      
-      <!-- Encabezado Compacto de Categoría / Catálogo -->
+
+      <!-- Encabezado Compacto con Trust Signals -->
       <div class="bg-white rounded-lg border border-slate-200/90 p-5 mb-6 flex flex-col md:flex-row md:items-center justify-between gap-4 shadow-sm">
         <div>
-          <h1 class="font-display text-2xl md:text-3xl font-extrabold text-brand-dark tracking-tight" data-i18n="hero_title">
-            Heavy Machinery & Industrial Equipment
+          <h1 id="plp-heading" class="font-display text-2xl md:text-3xl font-extrabold text-brand-obsidian tracking-tight" data-i18n="hero_title">
+            Industrial Machinery & Heavy Equipment
           </h1>
           <p class="text-slate-600 text-sm mt-1" data-i18n="hero_subtitle">
-            Live US inventory. Select any unit to inspect technical specifications and request a direct quote.
+            Verified US inventory. Filter by category and select any unit to view technical specs and request a quote.
           </p>
+          <div class="flex flex-wrap gap-x-5 gap-y-1 mt-3 text-xs font-medium text-slate-600">
+            <span class="flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-brand-gold" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span data-i18n="trust_1">US Inspected Equipment</span>
+            </span>
+            <span class="flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-brand-gold" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064"/></svg>
+              <span data-i18n="trust_2">Nationwide Freight & Export</span>
+            </span>
+          </div>
         </div>
-        <div class="shrink-0 bg-slate-100 px-4 py-2 rounded-md border border-slate-200 text-right">
-          <span id="contador-resultados" class="text-sm font-bold text-brand-dark"></span>
+        <div class="shrink-0 bg-brand-obsidian text-brand-gold px-4 py-2 rounded-md text-right shadow-sm">
+          <span id="contador-resultados" class="text-sm font-bold"></span>
         </div>
       </div>
 
-      <!-- Layout de 2 Columnas: Sidebar Filtros + Grid Productos -->
+      <!-- Layout de 2 Columnas: Sidebar Filtros en Cascada + Grid Productos -->
       <div id="catalogo" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-        
-        <!-- Sidebar de Filtros -->
-        <aside class="lg:col-span-3 bg-white rounded-lg border border-slate-200/90 p-5 shadow-sm space-y-5">
+
+        <!-- Sidebar de Filtros (3 niveles dinámicos + Marca) -->
+        <aside class="lg:col-span-3 bg-white rounded-lg border border-slate-200/90 p-5 shadow-sm space-y-4">
           <div class="flex items-center justify-between border-b border-slate-100 pb-3">
-            <h2 class="font-display font-bold text-sm uppercase tracking-wider text-brand-dark" data-i18n="filters_heading">Filter by</h2>
-            <button onclick="limpiarFiltros()" class="text-xs font-semibold text-brand-orange hover:underline" data-i18n="btn_clear_filters">
+            <h2 class="font-display font-bold text-sm uppercase tracking-wider text-brand-obsidian" data-i18n="filters_heading">Filter by</h2>
+            <button onclick="limpiarFiltros()" class="text-xs font-semibold text-amber-700 hover:underline" data-i18n="btn_clear_filters">
               Clear
             </button>
           </div>
 
+          <!-- Nivel 1: Categoría Principal -->
           <div>
-            <label class="block text-xs font-bold text-slate-700 mb-2" data-i18n="filter_cat_lbl">Category</label>
-            <select id="filtro-categoria" onchange="aplicarFiltros()" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm bg-white text-slate-800 focus:border-brand-orange outline-none">
-              <option value="ALL" data-i18n="filter_all">All</option>
+            <label for="filtro-categoria" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="filter_cat_lbl">Category</label>
+            <select id="filtro-categoria" onchange="onChangeCategoria()" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm bg-white text-slate-800 focus:border-brand-gold focus:ring-1 focus:ring-brand-gold outline-none">
+              <option value="ALL"></option>
             </select>
           </div>
 
-          <div>
-            <label class="block text-xs font-bold text-slate-700 mb-2" data-i18n="filter_brand_lbl">Brand / Manufacturer</label>
-            <select id="filtro-marca" onchange="aplicarFiltros()" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm bg-white text-slate-800 focus:border-brand-orange outline-none">
-              <option value="ALL" data-i18n="filter_all">All</option>
+          <!-- Nivel 2: Subcategoría (Aparece al elegir Categoría) -->
+          <div id="wrap-subcat1" class="hidden">
+            <label for="filtro-subcat1" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="filter_sub1_lbl">Subcategory</label>
+            <select id="filtro-subcat1" onchange="onChangeSubcat1()" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm bg-white text-slate-800 focus:border-brand-gold focus:ring-1 focus:ring-brand-gold outline-none">
+              <option value="ALL"></option>
             </select>
           </div>
 
-          <!-- Bloque de Asistencia Rápida -->
-          <div class="bg-slate-50 rounded-md p-4 border border-slate-200/80 pt-4">
-            <p class="text-xs font-bold text-brand-dark mb-1" data-i18n="sidebar_help_title">Can't find a specific unit?</p>
-            <p class="text-xs text-slate-500 mb-3" data-i18n="sidebar_help_desc">We source heavy machinery and industrial motors across the US upon request.</p>
-            <a href="#contacto" class="block text-center bg-brand-dark hover:bg-brand-navy text-white text-xs font-bold py-2 rounded transition" data-i18n="sidebar_help_btn">
+          <!-- Nivel 3: Subcategoría 2 (Solo aparece si Subcategoría tiene hijos, ej. Auxiliary Equipment) -->
+          <div id="wrap-subcat2" class="hidden">
+            <label for="filtro-subcat2" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="filter_sub2_lbl">Equipment Type</label>
+            <select id="filtro-subcat2" onchange="aplicarFiltros()" class="w-full border border-brand-gold rounded-md px-3 py-2 text-sm bg-amber-50/40 text-slate-900 font-medium focus:border-brand-gold focus:ring-1 focus:ring-brand-gold outline-none">
+              <option value="ALL"></option>
+            </select>
+          </div>
+
+          <!-- Marca -->
+          <div>
+            <label for="filtro-marca" class="block text-xs font-bold text-slate-700 mb-1.5" data-i18n="filter_brand_lbl">Brand / Manufacturer</label>
+            <select id="filtro-marca" onchange="aplicarFiltros()" class="w-full border border-slate-300 rounded-md px-3 py-2 text-sm bg-white text-slate-800 focus:border-brand-gold focus:ring-1 focus:ring-brand-gold outline-none">
+              <option value="ALL"></option>
+            </select>
+          </div>
+
+          <!-- Bloque de Asistencia Bajo Pedido -->
+          <div class="bg-brand-obsidian text-white rounded-md p-4 mt-2">
+            <p class="text-xs font-bold text-brand-gold mb-1" data-i18n="sidebar_help_title">Can't find a specific unit?</p>
+            <p class="text-xs text-slate-300 mb-3 leading-relaxed" data-i18n="sidebar_help_desc">We source industrial machinery across the US upon request.</p>
+            <a href="#contacto" class="block text-center bg-brand-gold hover:bg-brand-goldHover text-brand-obsidian text-xs font-bold py-2 rounded transition" data-i18n="sidebar_help_btn">
               Send Request
             </a>
           </div>
         </aside>
 
-        <!-- Grid de Tarjetas PLP -->
+        <!-- Grid de Productos -->
         <main class="lg:col-span-9">
           <div id="grid-maquinaria" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5">
             <p class="text-slate-500 col-span-full text-center py-12 text-sm" data-i18n="loading_msg">Loading inventory...</p>
@@ -240,8 +247,8 @@
     <!-- VISTA 2: PDP (FICHA TÉCNICA DE PRODUCTO)   -->
     <!-- ========================================== -->
     <div id="vista-pdp" class="hidden max-w-7xl mx-auto px-4 py-6">
-      <nav class="mb-4 flex items-center gap-2 text-xs font-medium text-slate-500">
-        <button onclick="volverAlCatalogo(event)" class="text-brand-orange hover:underline font-bold flex items-center gap-1">
+      <nav class="mb-4 flex flex-wrap items-center gap-2 text-xs font-medium text-slate-500">
+        <button onclick="volverAlCatalogo(event)" class="text-amber-700 hover:underline font-bold flex items-center gap-1">
           ← <span data-i18n="btn_back_plp">Back to catalog</span>
         </button>
         <span>/</span>
@@ -250,7 +257,7 @@
 
       <div class="bg-white rounded-lg border border-slate-200/90 shadow-sm overflow-hidden">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 p-6 md:p-8">
-          
+
           <!-- Galería -->
           <div class="lg:col-span-7">
             <div class="bg-white rounded-lg overflow-hidden border border-slate-200 aspect-[4/3] mb-3 flex items-center justify-center p-2">
@@ -262,29 +269,29 @@
           <!-- Especificaciones y Conversión -->
           <div class="lg:col-span-5 flex flex-col justify-between">
             <div>
-              <span id="pdp-categoria" class="inline-block bg-slate-100 text-brand-dark border border-slate-200 text-xs font-bold uppercase px-2.5 py-1 rounded mb-2.5"></span>
-              <h1 id="pdp-titulo" class="font-display text-2xl md:text-3xl font-extrabold text-brand-dark leading-snug mb-4"></h1>
-              
+              <span id="pdp-categoria" class="inline-block bg-brand-obsidian text-brand-gold text-xs font-bold uppercase px-2.5 py-1 rounded mb-2.5"></span>
+              <h1 id="pdp-titulo" class="font-display text-2xl md:text-3xl font-extrabold text-brand-obsidian leading-snug mb-4"></h1>
+
               <div class="bg-slate-50 rounded-lg border border-slate-200/80 p-4 my-4">
                 <h2 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3" data-i18n="pdp_specs_title">Technical Specifications</h2>
                 <dl class="divide-y divide-slate-200/70 text-sm">
-                  <div class="py-2 flex justify-between">
+                  <div class="py-2 flex justify-between gap-4">
                     <dt class="text-slate-500" data-i18n="spec_brand">Brand</dt>
                     <dd id="pdp-marca" class="font-semibold text-slate-900 text-right"></dd>
                   </div>
-                  <div class="py-2 flex justify-between">
+                  <div class="py-2 flex justify-between gap-4">
                     <dt class="text-slate-500" data-i18n="spec_model">Model</dt>
                     <dd id="pdp-modelo" class="font-semibold text-slate-900 text-right"></dd>
                   </div>
-                  <div class="py-2 flex justify-between">
+                  <div class="py-2 flex justify-between gap-4">
                     <dt class="text-slate-500" data-i18n="spec_year">Year</dt>
                     <dd id="pdp-anio" class="font-semibold text-slate-900 text-right"></dd>
                   </div>
-                  <div class="py-2 flex justify-between">
+                  <div class="py-2 flex justify-between gap-4">
                     <dt class="text-slate-500" data-i18n="spec_hours">Condition / Hours</dt>
                     <dd id="pdp-horas" class="font-semibold text-slate-900 text-right"></dd>
                   </div>
-                  <div class="py-2 flex justify-between">
+                  <div class="py-2 flex justify-between gap-4">
                     <dt class="text-slate-500" data-i18n="spec_location">Location</dt>
                     <dd id="pdp-ubicacion" class="font-semibold text-slate-900 text-right"></dd>
                   </div>
@@ -307,7 +314,7 @@
                 <span data-i18n="btn_wa_pdp">Quote via WhatsApp</span>
               </a>
               <button id="pdp-btn-form"
-                      class="w-full bg-brand-orange hover:bg-brand-orangeHover text-white font-bold py-3 px-4 rounded-md transition text-sm">
+                      class="w-full bg-brand-gold hover:bg-brand-goldHover text-brand-obsidian font-bold py-3 px-4 rounded-md transition text-sm">
                 <span data-i18n="btn_form_pdp">Request Formal Quote</span>
               </button>
             </div>
@@ -322,14 +329,14 @@
   <!-- Sección AEO / FAQ -->
   <section id="faq" class="bg-white py-12 border-t border-slate-200 mt-10">
     <div class="max-w-4xl mx-auto px-4">
-      <h2 class="font-display text-2xl font-extrabold text-brand-dark text-center mb-6" data-i18n="faq_title">Frequently Asked Questions</h2>
+      <h2 class="font-display text-2xl font-extrabold text-brand-obsidian text-center mb-6" data-i18n="faq_title">Frequently Asked Questions</h2>
       <div class="space-y-3">
-        <details class="p-4 border border-slate-200 rounded-lg bg-slate-50/60" open>
-          <summary class="font-bold cursor-pointer text-brand-dark text-sm" data-i18n="faq_q1">How do I get pricing and an inspection report?</summary>
+        <details class="p-4 border border-slate-200 rounded-lg bg-slate-50/70" open>
+          <summary class="font-bold cursor-pointer text-brand-obsidian text-sm" data-i18n="faq_q1">How do I get pricing and an inspection report?</summary>
           <p class="text-slate-600 text-sm mt-2 leading-relaxed" data-i18n="faq_a1">Open any equipment listing to view its technical sheet and click the WhatsApp button or submit the inquiry form. Our sales team will send formal pricing and operational videos.</p>
         </details>
-        <details class="p-4 border border-slate-200 rounded-lg bg-slate-50/60">
-          <summary class="font-bold cursor-pointer text-brand-dark text-sm" data-i18n="faq_q2">Do you arrange US domestic freight and international export?</summary>
+        <details class="p-4 border border-slate-200 rounded-lg bg-slate-50/70">
+          <summary class="font-bold cursor-pointer text-brand-obsidian text-sm" data-i18n="faq_q2">Do you arrange US domestic freight and international export?</summary>
           <p class="text-slate-600 text-sm mt-2 leading-relaxed" data-i18n="faq_a2">Yes. We coordinate flatbed/lowboy trucking across the US and port delivery (Miami, Houston, Savannah) for international export.</p>
         </details>
       </div>
@@ -337,43 +344,43 @@
   </section>
 
   <!-- Formulario CRM -->
-  <section id="contacto" class="bg-brand-dark text-white py-14">
+  <section id="contacto" class="bg-brand-charcoal text-white py-14 border-t border-brand-gold/25">
     <div class="max-w-3xl mx-auto px-4">
-      <h2 class="font-display text-2xl md:text-3xl font-extrabold text-center" data-i18n="form_title">Request a Quote or Information</h2>
+      <h2 class="font-display text-2xl md:text-3xl font-extrabold text-center text-white" data-i18n="form_title">Request a Quote or Information</h2>
       <p class="text-slate-400 text-center text-sm mt-2 mb-8" data-i18n="form_subtitle">
         Fill out your details and our commercial team will contact you shortly.
       </p>
-      
-      <form id="crm-form" class="bg-brand-navy p-6 md:p-8 rounded-lg space-y-4 border border-slate-700/80 shadow-lg">
+
+      <form id="crm-form" class="bg-brand-obsidian p-6 md:p-8 rounded-lg space-y-4 border border-slate-800 shadow-xl">
         <div class="grid md:grid-cols-2 gap-4">
           <div>
             <label class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="lbl_name">Full Name *</label>
-            <input type="text" id="nombre" required class="w-full px-3.5 py-2.5 rounded-md bg-brand-dark border border-slate-700 text-white text-sm focus:border-brand-orange outline-none">
+            <input type="text" id="nombre" required class="w-full px-3.5 py-2.5 rounded-md bg-brand-charcoal border border-slate-700 text-white text-sm focus:border-brand-gold outline-none">
           </div>
           <div>
             <label class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="lbl_company">Company</label>
-            <input type="text" id="empresa" class="w-full px-3.5 py-2.5 rounded-md bg-brand-dark border border-slate-700 text-white text-sm focus:border-brand-orange outline-none">
+            <input type="text" id="empresa" class="w-full px-3.5 py-2.5 rounded-md bg-brand-charcoal border border-slate-700 text-white text-sm focus:border-brand-gold outline-none">
           </div>
         </div>
         <div class="grid md:grid-cols-2 gap-4">
           <div>
             <label class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="lbl_email">Email Address *</label>
-            <input type="email" id="email" required class="w-full px-3.5 py-2.5 rounded-md bg-brand-dark border border-slate-700 text-white text-sm focus:border-brand-orange outline-none">
+            <input type="email" id="email" required class="w-full px-3.5 py-2.5 rounded-md bg-brand-charcoal border border-slate-700 text-white text-sm focus:border-brand-gold outline-none">
           </div>
           <div>
             <label class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="lbl_phone">Phone / WhatsApp *</label>
-            <input type="tel" id="telefono" required class="w-full px-3.5 py-2.5 rounded-md bg-brand-dark border border-slate-700 text-white text-sm focus:border-brand-orange outline-none">
+            <input type="tel" id="telefono" required class="w-full px-3.5 py-2.5 rounded-md bg-brand-charcoal border border-slate-700 text-white text-sm focus:border-brand-gold outline-none">
           </div>
         </div>
         <div>
           <label class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="lbl_machine">Equipment of Interest</label>
-          <input type="text" id="maquina" class="w-full px-3.5 py-2.5 rounded-md bg-brand-dark border border-slate-700 text-white text-sm focus:border-brand-orange outline-none">
+          <input type="text" id="maquina" class="w-full px-3.5 py-2.5 rounded-md bg-brand-charcoal border border-slate-700 text-white text-sm focus:border-brand-gold outline-none">
         </div>
         <div>
           <label class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="lbl_message">Message or Destination City / Port</label>
-          <textarea id="mensaje" rows="3" class="w-full px-3.5 py-2.5 rounded-md bg-brand-dark border border-slate-700 text-white text-sm focus:border-brand-orange outline-none"></textarea>
+          <textarea id="mensaje" rows="3" class="w-full px-3.5 py-2.5 rounded-md bg-brand-charcoal border border-slate-700 text-white text-sm focus:border-brand-gold outline-none"></textarea>
         </div>
-        <button type="submit" id="btn-submit" class="w-full bg-brand-orange hover:bg-brand-orangeHover text-white font-bold py-3 rounded-md transition text-sm shadow-md" data-i18n="btn_submit">
+        <button type="submit" id="btn-submit" class="w-full bg-brand-gold hover:bg-brand-goldHover text-brand-obsidian font-bold py-3 rounded-md transition text-sm shadow-md" data-i18n="btn_submit">
           Submit Inquiry
         </button>
         <p id="form-status" class="text-center text-sm font-medium hidden"></p>
@@ -392,26 +399,108 @@
   </a>
 
   <!-- Footer -->
-  <footer class="bg-[#09121C] text-slate-400 text-xs py-8 border-t border-slate-800">
+  <footer class="bg-brand-obsidian text-slate-400 text-xs py-8 border-t border-slate-800">
     <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
-      <p>© 2026 Machmila Heavy Machinery & Industrial Equipment. All rights reserved.</p>
+      <div class="flex items-center gap-3">
+        <img src="img/logo-machmila.png" alt="Machmila" class="h-7 w-auto object-contain opacity-90">
+        <p>© 2026 Machmila Industrial Machinery. All rights reserved.</p>
+      </div>
       <p>Miami, FL • sales@machmila.com • +1 (305) 409-2128</p>
     </div>
   </footer>
 
-  <!-- LÓGICA DE APLICACIÓN CON DETECCIÓN AUTOMÁTICA DE IDIOMA POR REGIÓN/NAVEGADOR -->
+  <!-- LÓGICA: TAXONOMÍA BILINGÜE 3 NIVELES + DETECCIÓN IDIOMA + CMS + CRM + GTM -->
   <script>
     const GOOGLE_SHEETS_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vRvHdcthFY5COImzJ-B7wKr80joMH93rz5yQPIDz6E0ECltZTqFO_R0KhI7Eb3u82H4UVsVwPOdMaL_/pub?gid=0&single=true&output=csv";
     const GOOGLE_APPS_SCRIPT_CRM_URL = "https://script.google.com/macros/s/AKfycbwr2Lv24CD1lS_Y8_F4hbRlSKGvQPovC97nAaqUxqK_FP22mzCkGYYuZtJXiXCMO0x79Q/exec";
     const TELEFONO_WHATSAPP = "13054092128";
+
+    // Árbol de categorías y subcategorías 100% bilingüe (la clave es el valor exacto en inglés)
+    const TAXONOMIA = [
+      {
+        en: "Plastic Processing Equipment",
+        es: "Procesamiento de Plástico",
+        subcats: [
+          { en: "Injection Molding Machines", es: "Máquinas de Inyección" },
+          { en: "Extrusion Machines", es: "Máquinas de Extrusión" },
+          { en: "Blow Molding Machines", es: "Máquinas de Soplado" },
+          { en: "Thermoforming Machines", es: "Termoformadoras" },
+          {
+            en: "Auxiliary Equipment",
+            es: "Equipos Auxiliares",
+            children: [
+              { en: "Chillers", es: "Chillers (Enfriadores)" },
+              { en: "Granulators / Grinders", es: "Granuladores / Molinos" },
+              { en: "Temperature Controllers", es: "Controladores de Temperatura" },
+              { en: "Material Dryers", es: "Secadores de Material" },
+              { en: "Material Loaders", es: "Cargadores de Material" },
+              { en: "Material Blenders", es: "Mezcladores / Dosificadores" },
+              { en: "Central Material Handling Systems", es: "Sistemas Centrales de Manejo de Material" }
+            ]
+          },
+          { en: "Industrial Robots", es: "Robots Industriales" }
+        ]
+      },
+      {
+        en: "Metalworking & Machining",
+        es: "Metalmecánica y Mecanizado",
+        subcats: [
+          { en: "CNC Machining Centers", es: "Centros de Mecanizado CNC" },
+          { en: "CNC Lathes", es: "Tornos CNC" },
+          { en: "Milling Machines", es: "Fresadoras" },
+          { en: "Press Brakes", es: "Dobladoras / Plegadoras" },
+          { en: "Laser Cutting Machines", es: "Cortadoras Láser" },
+          { en: "Punching Machines", es: "Punzonadoras" },
+          { en: "Metal Stamping Equipment", es: "Equipos de Estampado" }
+        ]
+      },
+      {
+        en: "Packaging Equipment",
+        es: "Equipos de Empaque",
+        subcats: [
+          { en: "Filling Machines", es: "Llenadoras" },
+          { en: "Labeling Machines", es: "Etiquetadoras" },
+          { en: "Capping Machines", es: "Tapadoras" },
+          { en: "Wrapping Machines", es: "Envolvedoras" },
+          { en: "Pallet Wrappers", es: "Envolvedoras de Pallets" },
+          { en: "Cartoning Machines", es: "Encajonadoras / Estuchadoras" },
+          { en: "Complete Packaging Lines", es: "Líneas Completas de Empaque" }
+        ]
+      },
+      {
+        en: "Material Handling",
+        es: "Manejo de Materiales",
+        subcats: [
+          { en: "Conveyors", es: "Bandas Transportadoras" },
+          { en: "Palletizing Systems", es: "Sistemas de Paletizado" },
+          { en: "Depalletizers", es: "Despaletizadores" },
+          { en: "Automated Storage Systems", es: "Almacenamiento Automatizado" },
+          { en: "Lifting Equipment", es: "Equipos de Izaje" },
+          { en: "Industrial Handling Systems", es: "Sistemas de Manejo Industrial" }
+        ]
+      },
+      {
+        en: "Other Industrial Machinery",
+        es: "Otra Maquinaria Industrial",
+        subcats: [
+          { en: "Industrial Equipment", es: "Equipos Industriales" },
+          { en: "Complete Production Lines", es: "Líneas Completas de Producción" },
+          { en: "Specialized Machinery", es: "Maquinaria Especializada" }
+        ]
+      }
+    ];
 
     const INVENTARIO_RESPALDO_LOCAL = [
       {
         slug: "reliance-electric-45hp-460v-gardner-denver",
         titulo_es: "Motor Eléctrico Industrial Reliance Electric 45 HP 460V Trifásico (Gardner Denver)",
         titulo_en: "Reliance Electric 45 HP 460V 3-Phase Industrial Electric Motor (Gardner Denver)",
-        categoria_es: "Motores Eléctricos",
-        categoria_en: "Electric Motors",
+        categoria_es: "Otra Maquinaria Industrial",
+        categoria_en: "Other Industrial Machinery",
+        subcat1_es: "Equipos Industriales",
+        subcat1_en: "Industrial Equipment",
+        subcat2_es: "",
+        subcat2_en: "",
         marca: "Reliance Electric / Gardner Denver",
         modelo: "90500061 (Frame 326TSC)",
         anio: "N/A",
@@ -426,25 +515,20 @@
       }
     ];
 
-    // DETECCIÓN INTELIGENTE DE IDIOMA (Habla hispana -> ES | USA / Habla inglesa -> EN)
     function detectarIdiomaInicial() {
-      // 1. Si el usuario ya eligió manualmente un idioma antes, respetar su decisión
       const guardado = localStorage.getItem('machmila_lang');
       if (guardado === 'es' || guardado === 'en') return guardado;
 
-      // 2. Revisar el idioma principal del navegador / dispositivo
       const navLang = (navigator.language || (navigator.languages && navigator.languages[0]) || '').toLowerCase();
       if (navLang.startsWith('es')) return 'es';
       if (navLang.startsWith('en')) return 'en';
 
-      // 3. Respaldo por zona horaria si el navegador tiene idioma neutro
       try {
         const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
         const zonasHispanas = ['Bogota', 'Mexico', 'Lima', 'Santiago', 'Buenos_Aires', 'Caracas', 'Guayaquil', 'Panama', 'Costa_Rica', 'Guatemala', 'Santo_Domingo', 'Madrid', 'Montevideo', 'Asuncion', 'La_Paz'];
         if (zonasHispanas.some(z => tz.includes(z))) return 'es';
       } catch (e) {}
 
-      // Por defecto para EE. UU. y resto del mundo: Inglés
       return 'en';
     }
 
@@ -454,25 +538,30 @@
 
     const textos = {
       es: {
-        meta_title: "Machmila | Venta de Maquinaria Pesada y Equipos Industriales en USA",
-        nav_inventory: "Todo el Inventario",
+        meta_title: "Machmila | Maquinaria Industrial y Equipos Pesados en USA",
+        nav_all_short: "Todo",
         trust_1: "Equipos Inspeccionados en USA",
         trust_2: "Envíos Nacionales y Exportación",
-        nav_faq: "Preguntas Frecuentes",
         btn_quote_nav: "Solicitar Cotización",
-        hero_title: "Maquinaria Pesada y Equipos Industriales",
-        hero_subtitle: "Inventario disponible en Estados Unidos. Selecciona un equipo para ver su ficha técnica y solicitar cotización directa.",
-        search_placeholder: "Buscar maquinaria, motores, marcas (ej: Reliance, Caterpillar, 45 HP)...",
+        hero_title: "Maquinaria Industrial y Equipos Pesados",
+        hero_subtitle: "Inventario verificado en Estados Unidos. Filtra por categoría y selecciona cualquier equipo para ver su ficha técnica.",
+        search_placeholder: "Buscar maquinaria, chillers, CNC, motores...",
         filters_heading: "Filtrar por",
         filter_cat_lbl: "Categoría",
+        filter_sub1_lbl: "Subcategoría",
+        filter_sub2_lbl: "Tipo de Equipo Auxiliar",
         filter_brand_lbl: "Marca / Fabricante",
-        filter_all: "Todas",
+        filter_all_cat: "Todas las categorías",
+        filter_all_sub1: "Todas las subcategorías",
+        filter_all_sub2: "Todos los tipos",
+        filter_all_brand: "Todas las marcas",
         btn_clear_filters: "Limpiar",
         sidebar_help_title: "¿No encuentras el equipo?",
-        sidebar_help_desc: "Ubicamos maquinaria y motores industriales bajo pedido en todo EE. UU.",
+        sidebar_help_desc: "Ubicamos maquinaria industrial bajo pedido en todo EE. UU.",
         sidebar_help_btn: "Enviar Requerimiento",
         loading_msg: "Cargando inventario...",
-        results_count: "equipos disponibles",
+        results_count_one: "equipo disponible",
+        results_count_many: "equipos disponibles",
         btn_view_details: "Ver Ficha Técnica",
         btn_back_plp: "Volver al catálogo",
         pdp_specs_title: "Ficha Técnica",
@@ -502,29 +591,37 @@
         sending: "Enviando solicitud...",
         sent_ok: "✅ ¡Solicitud enviada! Nos pondremos en contacto contigo pronto.",
         sent_err: "❌ Hubo un problema al enviar. Escríbenos directamente por WhatsApp.",
-        empty_cat: "No se encontraron equipos con esos filtros.",
+        empty_title: "Disponible bajo pedido",
+        empty_desc: "Aún no tenemos unidades publicadas con este filtro exacto, pero ubicamos este tipo de equipo directamente en Estados Unidos.",
+        empty_btn_form: "Solicitar este equipo",
+        empty_btn_wa: "Preguntar por WhatsApp",
         wa_float_msg: "Hola Machmila, quisiera información sobre su inventario"
       },
       en: {
-        meta_title: "Machmila | Heavy Machinery & Industrial Equipment Marketplace USA",
-        nav_inventory: "All Inventory",
+        meta_title: "Machmila | Industrial Machinery & Heavy Equipment Marketplace USA",
+        nav_all_short: "All",
         trust_1: "US Inspected Equipment",
         trust_2: "Nationwide Freight & Export",
-        nav_faq: "FAQ",
         btn_quote_nav: "Request a Quote",
-        hero_title: "Heavy Machinery & Industrial Equipment",
-        hero_subtitle: "Live US inventory. Select any unit to inspect technical specifications and request a direct quote.",
-        search_placeholder: "Search machinery, motors, brands (e.g., Reliance, Caterpillar, 45 HP)...",
+        hero_title: "Industrial Machinery & Heavy Equipment",
+        hero_subtitle: "Verified US inventory. Filter by category and select any unit to view technical specs and request a quote.",
+        search_placeholder: "Search machinery, chillers, CNC, motors...",
         filters_heading: "Filter by",
         filter_cat_lbl: "Category",
+        filter_sub1_lbl: "Subcategory",
+        filter_sub2_lbl: "Equipment Type",
         filter_brand_lbl: "Brand / Manufacturer",
-        filter_all: "All",
+        filter_all_cat: "All categories",
+        filter_all_sub1: "All subcategories",
+        filter_all_sub2: "All types",
+        filter_all_brand: "All brands",
         btn_clear_filters: "Clear",
         sidebar_help_title: "Can't find a specific unit?",
-        sidebar_help_desc: "We source heavy machinery and industrial motors across the US upon request.",
+        sidebar_help_desc: "We source industrial machinery across the US upon request.",
         sidebar_help_btn: "Send Request",
         loading_msg: "Loading inventory...",
-        results_count: "units available",
+        results_count_one: "unit available",
+        results_count_many: "units available",
         btn_view_details: "View Specifications",
         btn_back_plp: "Back to catalog",
         pdp_specs_title: "Technical Specifications",
@@ -554,24 +651,154 @@
         sending: "Sending inquiry...",
         sent_ok: "✅ Inquiry received! Our sales team will reach out shortly.",
         sent_err: "❌ Error sending form. Please contact us directly via WhatsApp.",
-        empty_cat: "No equipment matches your current filters.",
+        empty_title: "Available upon request",
+        empty_desc: "We currently don't have units listed under this exact filter, but we can source this equipment directly in the United States.",
+        empty_btn_form: "Request this equipment",
+        empty_btn_wa: "Ask on WhatsApp",
         wa_float_msg: "Hello Machmila, I would like information about your inventory"
       }
     };
 
+    // Normaliza equipos antiguos (ej. filas previas en el Sheet) a la nueva taxonomía
+    function normalizarEquipo(item) {
+      let catEn = (item.categoria_en || '').trim();
+      let sub1En = (item.subcat1_en || '').trim();
+      let sub2En = (item.subcat2_en || '').trim();
+
+      if (catEn === 'Electric Motors' || (!catEn && item.categoria_es === 'Motores Eléctricos')) {
+        catEn = 'Other Industrial Machinery';
+        sub1En = 'Industrial Equipment';
+      }
+
+      return {
+        ...item,
+        _catKey: catEn,
+        _sub1Key: sub1En,
+        _sub2Key: sub2En
+      };
+    }
+
+    function obtenerEtiquetaTaxonomia(catKey, sub1Key = '', sub2Key = '') {
+      const cat = TAXONOMIA.find(c => c.en.toLowerCase() === (catKey || '').toLowerCase());
+      if (!cat) return catKey || '';
+      if (!sub1Key) return cat[idiomaActual];
+
+      const sub1 = cat.subcats.find(s => s.en.toLowerCase() === sub1Key.toLowerCase());
+      if (!sub1) return `${cat[idiomaActual]} / ${sub1Key}`;
+      if (!sub2Key || !sub1.children) return sub1[idiomaActual];
+
+      const sub2 = sub1.children.find(ch => ch.en.toLowerCase() === sub2Key.toLowerCase());
+      return sub2 ? sub2[idiomaActual] : sub2Key;
+    }
+
+    function renderizarBarraCategorias() {
+      const cont = document.getElementById('barra-categorias');
+      const activa = document.getElementById('filtro-categoria').value;
+      const btnBase = "px-3 py-1 rounded-full transition font-medium border ";
+      const allBtn = `<button onclick="seleccionarCategoriaRapida('ALL')" class="${btnBase} ${activa === 'ALL' ? 'bg-brand-gold text-brand-obsidian border-brand-gold font-bold' : 'border-transparent hover:border-white/30 hover:text-white'}">${textos[idiomaActual].nav_all_short}</button>`;
+
+      const catsHtml = TAXONOMIA.map(cat => {
+        const esActiva = activa === cat.en;
+        return `<button onclick="seleccionarCategoriaRapida('${cat.en}')" class="${btnBase} ${esActiva ? 'bg-brand-gold text-brand-obsidian border-brand-gold font-bold' : 'border-transparent hover:border-white/30 hover:text-white'}">${cat[idiomaActual]}</button>`;
+      }).join('');
+
+      cont.innerHTML = allBtn + catsHtml;
+    }
+
+    function seleccionarCategoriaRapida(catKey) {
+      if (equipoActualPDP) volverAlCatalogo();
+      document.getElementById('filtro-categoria').value = catKey;
+      onChangeCategoria();
+      document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+
+    function poblarFiltrosTaxonomia() {
+      const selCat = document.getElementById('filtro-categoria');
+      const catPrev = selCat.value || 'ALL';
+      selCat.innerHTML = `<option value="ALL">${textos[idiomaActual].filter_all_cat}</option>` +
+        TAXONOMIA.map(c => `<option value="${c.en}">${c[idiomaActual]}</option>`).join('');
+      if ([...selCat.options].some(o => o.value === catPrev)) selCat.value = catPrev;
+
+      actualizarSubcat1(false);
+      poblarFiltroMarcas();
+      renderizarBarraCategorias();
+    }
+
+    function onChangeCategoria() {
+      actualizarSubcat1(true);
+      renderizarBarraCategorias();
+      aplicarFiltros();
+    }
+
+    function actualizarSubcat1(resetearHijos = true) {
+      const catKey = document.getElementById('filtro-categoria').value;
+      const wrap1 = document.getElementById('wrap-subcat1');
+      const sel1 = document.getElementById('filtro-subcat1');
+      const prev1 = resetearHijos ? 'ALL' : (sel1.value || 'ALL');
+
+      const catObj = TAXONOMIA.find(c => c.en === catKey);
+      if (catObj && catObj.subcats && catObj.subcats.length > 0) {
+        sel1.innerHTML = `<option value="ALL">${textos[idiomaActual].filter_all_sub1}</option>` +
+          catObj.subcats.map(s => `<option value="${s.en}">${s[idiomaActual]}</option>`).join('');
+        if ([...sel1.options].some(o => o.value === prev1)) sel1.value = prev1;
+        wrap1.classList.remove('hidden');
+      } else {
+        sel1.innerHTML = `<option value="ALL">${textos[idiomaActual].filter_all_sub1}</option>`;
+        sel1.value = 'ALL';
+        wrap1.classList.add('hidden');
+      }
+
+      actualizarSubcat2(resetearHijos);
+    }
+
+    function onChangeSubcat1() {
+      actualizarSubcat2(true);
+      aplicarFiltros();
+    }
+
+    function actualizarSubcat2(resetear = true) {
+      const catKey = document.getElementById('filtro-categoria').value;
+      const sub1Key = document.getElementById('filtro-subcat1').value;
+      const wrap2 = document.getElementById('wrap-subcat2');
+      const sel2 = document.getElementById('filtro-subcat2');
+      const prev2 = resetear ? 'ALL' : (sel2.value || 'ALL');
+
+      const catObj = TAXONOMIA.find(c => c.en === catKey);
+      const sub1Obj = catObj ? catObj.subcats.find(s => s.en === sub1Key) : null;
+
+      if (sub1Obj && sub1Obj.children && sub1Obj.children.length > 0) {
+        sel2.innerHTML = `<option value="ALL">${textos[idiomaActual].filter_all_sub2}</option>` +
+          sub1Obj.children.map(ch => `<option value="${ch.en}">${ch[idiomaActual]}</option>`).join('');
+        if ([...sel2.options].some(o => o.value === prev2)) sel2.value = prev2;
+        wrap2.classList.remove('hidden');
+      } else {
+        sel2.innerHTML = `<option value="ALL">${textos[idiomaActual].filter_all_sub2}</option>`;
+        sel2.value = 'ALL';
+        wrap2.classList.add('hidden');
+      }
+    }
+
+    function poblarFiltroMarcas() {
+      const selMarca = document.getElementById('filtro-marca');
+      const prev = selMarca.value || 'ALL';
+      const marcas = [...new Set(inventarioGlobal.map(i => i.marca).filter(Boolean))];
+      selMarca.innerHTML = `<option value="ALL">${textos[idiomaActual].filter_all_brand}</option>` +
+        marcas.map(m => `<option value="${m}">${m}</option>`).join('');
+      if ([...selMarca.options].some(o => o.value === prev)) selMarca.value = prev;
+    }
+
     function cambiarIdioma(lang, guardarPreferencia = false) {
       idiomaActual = lang;
-      if (guardarPreferencia) {
-        localStorage.setItem('machmila_lang', lang);
-      }
+      if (guardarPreferencia) localStorage.setItem('machmila_lang', lang);
+
       document.documentElement.lang = lang;
       document.title = textos[lang].meta_title;
 
       document.getElementById('btn-lang-es').className = lang === 'es'
-        ? 'px-2.5 py-1 rounded font-bold bg-brand-orange text-white transition'
+        ? 'px-2.5 py-1 rounded font-bold bg-brand-gold text-brand-obsidian transition'
         : 'px-2.5 py-1 rounded font-bold text-slate-300 hover:text-white transition';
       document.getElementById('btn-lang-en').className = lang === 'en'
-        ? 'px-2.5 py-1 rounded font-bold bg-brand-orange text-white transition'
+        ? 'px-2.5 py-1 rounded font-bold bg-brand-gold text-brand-obsidian transition'
         : 'px-2.5 py-1 rounded font-bold text-slate-300 hover:text-white transition';
 
       document.getElementById('filtro-texto').placeholder = textos[lang].search_placeholder;
@@ -582,31 +809,25 @@
         if (textos[lang][key]) el.textContent = textos[lang][key];
       });
 
-      if (inventarioGlobal.length > 0) {
-        poblarFiltros();
-        aplicarFiltros();
-      }
-
-      if (equipoActualPDP) {
-        mostrarPDP(equipoActualPDP, false);
-      }
+      poblarFiltrosTaxonomia();
+      if (inventarioGlobal.length > 0) aplicarFiltros();
+      if (equipoActualPDP) mostrarPDP(equipoActualPDP, false);
     }
 
     async function cargarInventario() {
-      // Aplicar el idioma detectado desde el primer milisegundo
       cambiarIdioma(idiomaActual, false);
 
       try {
         const res = await fetch(GOOGLE_SHEETS_CSV_URL);
         if (!res.ok) throw new Error("CORS o red");
         const csvText = await res.text();
-        const parsed = parseCSV(csvText);
-        inventarioGlobal = parsed.length > 0 ? parsed : INVENTARIO_RESPALDO_LOCAL;
+        const parsed = parseCSV(csvText).map(normalizarEquipo);
+        inventarioGlobal = parsed.length > 0 ? parsed : INVENTARIO_RESPALDO_LOCAL.map(normalizarEquipo);
       } catch (error) {
-        inventarioGlobal = INVENTARIO_RESPALDO_LOCAL;
+        inventarioGlobal = INVENTARIO_RESPALDO_LOCAL.map(normalizarEquipo);
       }
 
-      poblarFiltros();
+      poblarFiltrosTaxonomia();
       aplicarFiltros();
 
       const params = new URLSearchParams(window.location.search);
@@ -650,76 +871,97 @@
       return result;
     }
 
-    function poblarFiltros() {
-      const selCat = document.getElementById('filtro-categoria');
-      const selMarca = document.getElementById('filtro-marca');
-      const catActual = selCat.value;
-      const marcaActual = selMarca.value;
-
-      const campoCat = idiomaActual === 'es' ? 'categoria_es' : 'categoria_en';
-      const categorias = [...new Set(inventarioGlobal.map(i => i[campoCat]).filter(Boolean))];
-      const marcas = [...new Set(inventarioGlobal.map(i => i.marca).filter(Boolean))];
-
-      selCat.innerHTML = `<option value="ALL">${textos[idiomaActual].filter_all}</option>` +
-        categorias.map(c => `<option value="${c}">${c}</option>`).join('');
-      selMarca.innerHTML = `<option value="ALL">${textos[idiomaActual].filter_all}</option>` +
-        marcas.map(m => `<option value="${m}">${m}</option>`).join('');
-
-      if ([...selCat.options].some(o => o.value === catActual)) selCat.value = catActual;
-      if ([...selMarca.options].some(o => o.value === marcaActual)) selMarca.value = marcaActual;
-    }
-
     function aplicarFiltros() {
       const texto = document.getElementById('filtro-texto').value.toLowerCase();
       const cat = document.getElementById('filtro-categoria').value;
+      const sub1 = document.getElementById('filtro-subcat1').value;
+      const sub2 = document.getElementById('filtro-subcat2').value;
       const marca = document.getElementById('filtro-marca').value;
-      const campoCat = idiomaActual === 'es' ? 'categoria_es' : 'categoria_en';
 
       const filtrados = inventarioGlobal.filter(item => {
         const titulo = (idiomaActual === 'es' ? item.titulo_es : item.titulo_en).toLowerCase();
         const desc = (idiomaActual === 'es' ? item.desc_corta_es : item.desc_corta_en).toLowerCase();
         const coincideTexto = !texto || titulo.includes(texto) || desc.includes(texto) || (item.modelo || '').toLowerCase().includes(texto) || (item.marca || '').toLowerCase().includes(texto);
-        const coincideCat = cat === 'ALL' || item[campoCat] === cat;
+        const coincideCat = cat === 'ALL' || item._catKey.toLowerCase() === cat.toLowerCase();
+        const coincideSub1 = sub1 === 'ALL' || item._sub1Key.toLowerCase() === sub1.toLowerCase();
+        const coincideSub2 = sub2 === 'ALL' || item._sub2Key.toLowerCase() === sub2.toLowerCase();
         const coincideMarca = marca === 'ALL' || item.marca === marca;
-        return coincideTexto && coincideCat && coincideMarca;
+        return coincideTexto && coincideCat && coincideSub1 && coincideSub2 && coincideMarca;
       });
 
-      document.getElementById('contador-resultados').textContent = `${filtrados.length} ${textos[idiomaActual].results_count}`;
-      renderizarPLP(filtrados);
+      const word = filtrados.length === 1 ? textos[idiomaActual].results_count_one : textos[idiomaActual].results_count_many;
+      document.getElementById('contador-resultados').textContent = `${filtrados.length} ${word}`;
+      renderizarPLP(filtrados, cat, sub1, sub2);
     }
 
     function limpiarFiltros() {
       document.getElementById('filtro-texto').value = '';
       document.getElementById('filtro-categoria').value = 'ALL';
       document.getElementById('filtro-marca').value = 'ALL';
+      actualizarSubcat1(true);
+      renderizarBarraCategorias();
       aplicarFiltros();
     }
 
-    function renderizarPLP(items) {
+    function solicitarEquipoFiltro(etiqueta) {
+      document.getElementById('maquina').value = etiqueta;
+      document.getElementById('contacto').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function renderizarPLP(items, cat, sub1, sub2) {
       const grid = document.getElementById('grid-maquinaria');
+
       if (items.length === 0) {
-        grid.innerHTML = `<p class="text-slate-500 col-span-full text-center py-12 bg-white rounded-lg border border-slate-200">${textos[idiomaActual].empty_cat}</p>`;
+        const etiquetaFiltro = [
+          cat !== 'ALL' ? obtenerEtiquetaTaxonomia(cat) : '',
+          sub1 !== 'ALL' ? obtenerEtiquetaTaxonomia(cat, sub1) : '',
+          sub2 !== 'ALL' ? obtenerEtiquetaTaxonomia(cat, sub1, sub2) : ''
+        ].filter(Boolean).join(' › ') || (idiomaActual === 'es' ? 'Maquinaria industrial' : 'Industrial machinery');
+
+        const waMsg = idiomaActual === 'es'
+          ? `Hola Machmila, estoy buscando equipos en la categoría: ${etiquetaFiltro}`
+          : `Hello Machmila, I am looking for equipment in: ${etiquetaFiltro}`;
+
+        grid.innerHTML = `
+          <div class="col-span-full bg-white rounded-lg border border-slate-200 p-10 text-center shadow-sm">
+            <span class="inline-block bg-brand-obsidian text-brand-gold text-xs font-bold uppercase px-3 py-1 rounded mb-3">
+              ${etiquetaFiltro}
+            </span>
+            <h3 class="font-display text-xl font-extrabold text-brand-obsidian mb-2">${textos[idiomaActual].empty_title}</h3>
+            <p class="text-sm text-slate-600 max-w-lg mx-auto mb-6">${textos[idiomaActual].empty_desc}</p>
+            <div class="flex flex-wrap justify-center gap-3">
+              <button onclick="solicitarEquipoFiltro('${etiquetaFiltro.replace(/'/g, "\\'")}')" class="bg-brand-gold hover:bg-brand-goldHover text-brand-obsidian font-bold text-sm px-5 py-2.5 rounded-md transition">
+                ${textos[idiomaActual].empty_btn_form}
+              </button>
+              <a href="https://wa.me/${TELEFONO_WHATSAPP}?text=${encodeURIComponent(waMsg)}" target="_blank" rel="noopener" class="bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-sm px-5 py-2.5 rounded-md transition">
+                ${textos[idiomaActual].empty_btn_wa}
+              </a>
+            </div>
+          </div>
+        `;
         return;
       }
 
       grid.innerHTML = items.map(item => {
         const titulo = idiomaActual === 'es' ? item.titulo_es : item.titulo_en;
-        const categoria = idiomaActual === 'es' ? item.categoria_es : item.categoria_en;
+        const categoriaLabel = item._sub2Key
+          ? obtenerEtiquetaTaxonomia(item._catKey, item._sub1Key, item._sub2Key)
+          : (item._sub1Key ? obtenerEtiquetaTaxonomia(item._catKey, item._sub1Key) : obtenerEtiquetaTaxonomia(item._catKey));
         const descCorta = idiomaActual === 'es' ? item.desc_corta_es : item.desc_corta_en;
         const primeraImagen = (item.imagenes || '').split(',')[0].trim() || 'https://placehold.co/600x400?text=Machmila';
 
         return `
-          <article onclick="abrirPDPPorSlug('${item.slug}')" class="cursor-pointer bg-white rounded-lg border border-slate-200/90 overflow-hidden flex flex-col justify-between hover:shadow-lg hover:border-brand-orange transition duration-200 group">
+          <article onclick="abrirPDPPorSlug('${item.slug}')" class="cursor-pointer bg-white rounded-lg border border-slate-200/90 overflow-hidden flex flex-col justify-between hover:shadow-xl hover:border-brand-gold transition duration-200 group">
             <div>
               <div class="relative h-52 bg-white border-b border-slate-100 p-3 flex items-center justify-center overflow-hidden">
                 <img src="${primeraImagen}" alt="${titulo}" loading="lazy" class="max-h-full max-w-full object-contain group-hover:scale-105 transition duration-300">
-                <span class="absolute top-2.5 left-2.5 bg-slate-100 text-slate-700 border border-slate-200 text-[11px] font-bold px-2 py-0.5 rounded">
-                  ${categoria}
+                <span class="absolute top-2.5 left-2.5 bg-brand-obsidian text-brand-gold text-[11px] font-bold px-2.5 py-0.5 rounded">
+                  ${categoriaLabel}
                 </span>
               </div>
               <div class="p-4">
-                <span class="text-[11px] font-bold uppercase tracking-wider text-brand-orange block mb-1">${item.marca || ''}</span>
-                <h2 class="font-display text-base font-bold text-slate-900 group-hover:text-brand-orange transition line-clamp-2 leading-snug mb-2">
+                <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700 block mb-1">${item.marca || ''}</span>
+                <h2 class="font-display text-base font-bold text-brand-obsidian group-hover:text-amber-700 transition line-clamp-2 leading-snug mb-2">
                   ${titulo}
                 </h2>
                 <p class="text-xs text-slate-600 line-clamp-3 leading-relaxed">
@@ -728,7 +970,7 @@
               </div>
             </div>
             <div class="px-4 pb-4 pt-1">
-              <span class="block w-full text-center bg-slate-100 group-hover:bg-brand-orange group-hover:text-white text-brand-dark text-xs font-bold py-2.5 rounded-md transition">
+              <span class="block w-full text-center bg-brand-obsidian group-hover:bg-brand-gold group-hover:text-brand-obsidian text-white text-xs font-bold py-2.5 rounded-md transition">
                 ${textos[idiomaActual].btn_view_details}
               </span>
             </div>
@@ -745,13 +987,20 @@
     function mostrarPDP(item, actualizarHistorial = true) {
       equipoActualPDP = item;
       const titulo = idiomaActual === 'es' ? item.titulo_es : item.titulo_en;
-      const categoria = idiomaActual === 'es' ? item.categoria_es : item.categoria_en;
+      const rutaCat = [
+        obtenerEtiquetaTaxonomia(item._catKey),
+        item._sub1Key ? obtenerEtiquetaTaxonomia(item._catKey, item._sub1Key) : '',
+        item._sub2Key ? obtenerEtiquetaTaxonomia(item._catKey, item._sub1Key, item._sub2Key) : ''
+      ].filter(Boolean).join(' › ');
+      const badgeCat = item._sub2Key
+        ? obtenerEtiquetaTaxonomia(item._catKey, item._sub1Key, item._sub2Key)
+        : (item._sub1Key ? obtenerEtiquetaTaxonomia(item._catKey, item._sub1Key) : obtenerEtiquetaTaxonomia(item._catKey));
       const descLarga = idiomaActual === 'es' ? item.desc_larga_es : item.desc_larga_en;
       const listaImagenes = (item.imagenes || '').split(',').map(s => s.trim()).filter(Boolean);
 
       document.title = `${titulo} | Machmila`;
-      document.getElementById('pdp-breadcrumb-cat').textContent = categoria;
-      document.getElementById('pdp-categoria').textContent = categoria;
+      document.getElementById('pdp-breadcrumb-cat').textContent = rutaCat;
+      document.getElementById('pdp-categoria').textContent = badgeCat;
       document.getElementById('pdp-titulo').textContent = titulo;
       document.getElementById('pdp-marca').textContent = item.marca || '-';
       document.getElementById('pdp-modelo').textContent = item.modelo || '-';
@@ -766,7 +1015,7 @@
 
       const contMiniaturas = document.getElementById('pdp-miniaturas');
       contMiniaturas.innerHTML = listaImagenes.map((src, idx) => `
-        <button onclick="cambiarFotoPDP('${src}')" class="border-2 ${idx === 0 ? 'border-brand-orange' : 'border-slate-200'} hover:border-brand-orange rounded-md overflow-hidden aspect-square bg-white p-1">
+        <button onclick="cambiarFotoPDP('${src}')" class="border-2 ${idx === 0 ? 'border-brand-gold' : 'border-slate-200'} hover:border-brand-gold rounded-md overflow-hidden aspect-square bg-white p-1">
           <img src="${src}" alt="${titulo} ${idx + 1}" class="w-full h-full object-contain">
         </button>
       `).join('');
@@ -823,7 +1072,7 @@
       e.preventDefault();
       const btn = document.getElementById('btn-submit');
       const status = document.getElementById('form-status');
-      
+
       btn.disabled = true;
       btn.textContent = textos[idiomaActual].sending;
 
